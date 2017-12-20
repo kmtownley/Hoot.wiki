@@ -9,22 +9,22 @@
     * State: errors.login
 
 ## Business Page
-    * ReviewIndexContainer
-        * ReviewIndexItem
+* `ReviewIndexContainer`
+    * `ReviewIndexItem`
 
 ## Search/Filter 
-    * BusinessSearchIndexContainer + BusinessSearchIndex
-        Components:
-            * BusinessSearchIndexItem
+* `BusinessSearchIndexContaine`r + `BusinessSearchIndex`
+    Components:
+        * `BusinessSearchIndexItem`
 
 ## Map
-    *
+*
 
 ## NavBar
-    * Components:
-        * BusinessSearchIndexContainer + BusinessSearchIndex
+* Components:
+    * `BusinessSearchIndexContainer` + `BusinessSearchIndex`
             *
  
 ## Dashboard/Profile 
-    * ReviewIndexContainer/ProfileIndexContainer
-        * ReviewIndexItem
+* `ReviewIndexContainer`/`ProfileIndexContainer`
+        * `ReviewIndexItem`
