@@ -25,7 +25,7 @@
 ## Map
 * `MapSearchContainer` + `MapSearchIndex`
     * Components
-        * MapSearchIndex
+        * `MapSearchIndex`
 
 ## NavBar
 * Components:
