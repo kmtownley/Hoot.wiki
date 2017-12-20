@@ -13,12 +13,13 @@
     * `ReviewIndexItem`
 
 ## Search/Filter 
-* `BusinessSearchIndexContaine`r + `BusinessSearchIndex`
+* `BusinessSearchIndexContainer` + `BusinessSearchIndex`
     * Components:
          * `BusinessSearchIndexItem`
 
+
 ## Map
-*
+* 
 
 ## NavBar
 * Components:
