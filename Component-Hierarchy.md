@@ -19,6 +19,7 @@
 * `BusinessSearchIndexContainer` + `BusinessSearchIndex` 
     * Components:
          * `BusinessSearchIndexItem`
+* `FilterSearchContainer` + `FilterSearchIndex`
 
 
 ## Map
