@@ -4,6 +4,7 @@
 ## Ratings/Reviews
 ![](https://i.imgur.com/3NYaL9w.png)
 
-
+## Business Page
+![](https://i.imgur.com/WF1vt4v.png)
 
 
