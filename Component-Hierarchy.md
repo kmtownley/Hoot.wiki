@@ -14,8 +14,8 @@
 
 ## Search/Filter 
 * `BusinessSearchIndexContaine`r + `BusinessSearchIndex`
-    Components:
-        * `BusinessSearchIndexItem`
+    * Components:
+         * `BusinessSearchIndexItem`
 
 ## Map
 *
