@@ -5,8 +5,8 @@
         * MainPage
 
 ## Session
-    * SessionFormContainer + SessionForm
-        *State: errors.login
+* SessionFormContainer + SessionForm
+    * State: errors.login
 
 ## Business Page
     * ReviewIndexContainer
