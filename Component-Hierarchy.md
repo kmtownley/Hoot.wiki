@@ -9,11 +9,13 @@
     * State: errors.login
 
 ## Business Page
-* `ReviewIndexContainer`
-    * `ReviewIndexItem`
+* `ReviewIndexContainer` + `ReviewIndex`
+    * Components
+        * `ReviewIndexItem`
+* 
 
 ## Search/Filter 
-* `BusinessSearchIndexContainer` + `BusinessSearchIndex`
+* `BusinessSearchIndexContainer` + `BusinessSearchIndex` 
     * Components:
          * `BusinessSearchIndexItem`
 
@@ -24,6 +26,7 @@
 ## NavBar
 * Components:
     * `BusinessSearchIndexContainer` + `BusinessSearchIndex`
+    * `SessionButtonsContainer` + `SessionButtons`
 
  
 ## Dashboard/Profile 
