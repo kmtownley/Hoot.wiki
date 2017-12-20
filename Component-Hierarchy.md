@@ -5,7 +5,7 @@
         * MainPage
 
 ## Session
-* SessionFormContainer + SessionForm
+* `SessionFormContainer` + `SessionForm`
     * State: errors.login
 
 ## Business Page
