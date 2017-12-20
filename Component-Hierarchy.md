@@ -12,7 +12,7 @@
 * `ReviewIndexContainer` + `ReviewIndex`
     * Components
         * `ReviewIndexItem`
-* `ReviewShowContainer` + 'ReviewShow'
+* `ReviewShowContainer` + `ReviewShow`
 * `ReviewFormContainer` + `ReviewForm`
 
 ## Search/Filter 
@@ -22,7 +22,9 @@
 
 
 ## Map
-* 
+* `MapSearchContainer` + `MapSearchIndex`
+    * Components
+        * MapSearchIndex
 
 ## NavBar
 * Components:
