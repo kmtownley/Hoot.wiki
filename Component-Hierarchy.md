@@ -1,8 +1,8 @@
 # Functional Component Hierarchy
-* Root 
-   * App
-        * Navbar
-        * MainPage
+* `Root` 
+   * `App`
+        * `Navbar`
+        * `MainPage`
 
 ## Session
 * `SessionFormContainer` + `SessionForm`
@@ -23,7 +23,7 @@
 ## NavBar
 * Components:
     * `BusinessSearchIndexContainer` + `BusinessSearchIndex`
-            *
+
  
 ## Dashboard/Profile 
 * `ReviewIndexContainer`/`ProfileIndexContainer`
