@@ -1,1 +1,1 @@
-![Wireframe_session](https://imgur.com/a/ztHxr)
+![](https://imgur.com/a/ztHxr)mgur.com/a/ztHxr)
