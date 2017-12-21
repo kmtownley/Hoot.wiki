@@ -19,5 +19,5 @@
 * `GET /api/businessId/reviews` - returns appropriate reviews filtered by `business_id`
 * `GET /api/reviews/:id` - returns a review 
 * `POST /api/reviews` - creates a review 
-* `DELETE /api/reviews/user_id/:id` - deletes current user's review
+* `DELETE /api/reviews/:id` - deletes current user's review
 
