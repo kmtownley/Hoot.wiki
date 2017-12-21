@@ -17,14 +17,14 @@
            reviews: [3]
          },
          3: {
-           id: 2,
+           id: 3,
            username: 'PadmaL',
            email: 'Padma@bravo.org',
            img_url: 'http://mypic.com,
            reviews: [1]
          },
          4: {
-           id: 3,
+           id: 4,
            username: 'MassimoB'
            email: 'massimobetturo@yahoo.org'
            img_url: 'http://instaprofile.com'
@@ -36,7 +36,7 @@
            id: 1,
            body: 'Great service and good food. Lots of options and everything is veggie friendly!
            business_id: 2,
-           author_id: 2,
+           author_id: 3,
            star_rating: 4
         },
          2: {
@@ -62,15 +62,18 @@
          } 
        }
        ui: {
-         loading: true/false
-         },
          errors: {
-          login: ["Sorry, the username provided does not match any in our records"],
-          star_rating: ["Please provide a star rating"]
-          review_body: ["Please add a review before submitting"],  
-         },
-         session: {
-           id: 15
+           login: ["Sorry, the username provided does not match any in our records"],
+           star_rating: ["Please provide a star rating"],
+           review_body: ["Please add a review before submitting"],  
+         }
+       }
+         
+       session: {
+         current_user { 
+           username: 'PadmaL',
+           id: 3,
+           reviewed_post_ids [3]
          }
        }     
      }      
