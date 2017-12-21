@@ -1,12 +1,12 @@
-{
-  entities: { . 
-    users: {
-      1: {
-        id: 1,
-        username: 'Anthony Bourdaine',
-        email: 'Abourd@gmail.com',
-        img_url: 'http://instaprofile.com,
-        reviews: [2, 5, 7, 9]
+{  
+    entities: {  
+        users: {
+           1: {
+           id: 1,
+           username: 'Anthony Bourdaine',
+           email: 'Abourd@gmail.com',
+           img_url: 'http://instaprofile.com,
+           reviews: [2, 5, 7, 9]
       },
      2: {
        id: 2,
