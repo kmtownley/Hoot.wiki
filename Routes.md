@@ -2,6 +2,7 @@
 ## Frontend Routes 
 * `/signup`
 * `/login`
+* `/search` - homepage
 * `/reviews/new` - create a review
 * `/reviews/reviewId` - show review 
 * `/businesses/:businessId`- show business
