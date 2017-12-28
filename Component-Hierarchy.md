@@ -6,17 +6,22 @@
 
 ## Session
 * `SessionFormContainer` + `SessionForm`
+    * Route: `/#/login` & `/#/signup`
     * State: errors.login
 
 ## Business Page
 * `ReviewIndexContainer` + `ReviewIndex`
+    * Route: `/#/businesses/:id` 
     * Components
         * `ReviewIndexItem`
 * `ReviewShowContainer` + `ReviewShow`
+    * Route: `/#/reviews/:id`
 * `ReviewFormContainer` + `ReviewForm`
+    * Route `/#/reviews/:id/new` 
 
 ## Search/Filter 
 * `BusinessSearchIndexContainer` + `BusinessSearchIndex` 
+    * Route: `/#/businesses`
     * Components:
          * `BusinessSearchIndexItem`
 * `FilterSearchContainer` + `FilterSearchIndex`
