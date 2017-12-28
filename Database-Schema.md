@@ -1,7 +1,6 @@
 # `businesses`
-/***
-| __Column Name__ | __Data Type__ | __Validations__ |
-|-----------------|---------------|-----------------|
-| Cat             | Soccer        | Apple           |
-| Dog             | Basketball    | Orange          |
-***/
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
