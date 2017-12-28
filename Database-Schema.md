@@ -2,12 +2,20 @@
 | Column Name   | Data Type        | Validations |
 | ------------- |:----------------:| -----------:|
 | `id`          | integer          | not null, primary key |
-| `name`        | text             | not null           |
-| `owner_id`    | integer          | not null        |
-| `description` | text             | not null        |
-| `image_url`   | string           | not null        |
+| `name`        | text             | not null, indexed     |
+| `owner_id`    | integer          | not null     |
+| `description` | text             | not null     |
+| `image_url`   | string           |       |
 | `rating`      | float            |       |
-| `created_at`  | datetime         | not null       |
+| `website_url` | string           |       |
+| `phone_number`| integer          | not null     |
+| `address`     | string           | not null     |
+| `city`        | string           | not null, indexed |
+| `state`       | string           | not null, indexed |
+| `zipcode`     | integer          | not null, indexed |
+| `lat`         | float            | not null     |
+| `long`        | longitude        | not null     |
+| `created_at`  | datetime         | not null     |
 | `updated_at`  | datetime         | not null     |
 
 # `users`
@@ -19,3 +27,16 @@
 | `session_token`| text            | not null        |
 | `created_at`  | datetime         | not null       |
 | `updated_at`  | datetime         | not null     |
+
+# `reviews`
+| Column Name   | Data Type        | Validations |
+| ------------- |:----------------:| -----------:|
+| `id`          | integer          | not null, primary key |
+| `rating`      | integer          | not null           |
+| `business_id` | integer          | not null, foreign key |
+| `author_id`   | integer          | not null, foreign key |
+| `profile_image_url` | string     |      |
+| `created_at`  | datetime         | not null       |
+| `updated_at`  | datetime         | not null     |
+
+
