@@ -17,6 +17,7 @@
 | `long`        | longitude        | not null     |
 | `created_at`  | datetime         | not null     |
 | `updated_at`  | datetime         | not null     |
+### owner_id references users 
 
 # `users`
 | Column Name   | Data Type        | Validations |
@@ -40,4 +41,4 @@
 | `created_at`  | datetime         | not null |
 | `updated_at`  | datetime         | not null |
 
-
+### author_id references users 
