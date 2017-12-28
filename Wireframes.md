@@ -5,7 +5,7 @@
 ![](https://i.imgur.com/3NYaL9w.png)
 
 ## Business Page
-![](https://i.imgur.com/CcAAhr2.png)
+![](https://i.imgur.com/e6ysfxd.png)
 
 ## Map
 ![](https://i.imgur.com/qo7MnRS.png)
