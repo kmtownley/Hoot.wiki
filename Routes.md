@@ -4,7 +4,8 @@
 * `/login`
 * `/search` - homepage
 * `/reviews/new` - create a review
-* `/reviews/reviewId` - show review 
+* `/reviews/reviewId` - show review
+* `/businesses` - search bar for all businesses 
 * `/businesses/:businessId`- show business
 
 ## API Endpoints 
@@ -19,5 +20,6 @@
 * `GET /api/businessId/reviews` - returns appropriate reviews filtered by `business_id`
 * `GET /api/reviews/:id` - returns a review 
 * `POST /api/reviews` - creates a review 
+* `PATCH /api/reviews/:id` - edits a review 
 * `DELETE /api/reviews/:id` - deletes current user's review
 
