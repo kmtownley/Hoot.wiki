@@ -32,11 +32,12 @@
 | Column Name   | Data Type        | Validations |
 | ------------- |:----------------:| -----------:|
 | `id`          | integer          | not null, primary key |
-| `rating`      | integer          | not null           |
+| `rating`      | integer          | not null |
+| `body`        | text             |      |
 | `business_id` | integer          | not null, foreign key |
 | `author_id`   | integer          | not null, foreign key |
 | `profile_image_url` | string     |      |
-| `created_at`  | datetime         | not null       |
-| `updated_at`  | datetime         | not null     |
+| `created_at`  | datetime         | not null |
+| `updated_at`  | datetime         | not null |
 
 
