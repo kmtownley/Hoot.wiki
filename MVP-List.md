@@ -9,18 +9,20 @@ Hoot is an application that provides a searchable database for connecting users 
         * When adequately seeded, able to demonstrate the feature
         * Shows view of business on map
         * Users may view multiple reviews of the business 
-        * Bug-free navigation
+        * Smooth, bug-free navigation
+        * Adequate Styling
         * User friendly interface 
 ## 5. Reviews and Ratings 
         * Users may create and edit reviews for a business 
         * When adequately seeded, able to demonstrate the feature
-        * Bug-free navigation
+        * Smooth, bug-free navigation
         * User friendly interface 
+        * Adequate styling 
 ## 6. Search and Filters 
         * Users may filter results based on preferences 
         * Users may search for businesses through text
         * When adequately seeded, able to demonstrate the feature
-        * Bug-free navigation
+        * Smooth, bug-free navigation
         * User friendly interface
 ## 7. Map 
         * Will show the business on the map 
