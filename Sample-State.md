@@ -55,7 +55,8 @@
            phoneNumber: '674-353-8798',
            cuisine: 'Traditional Thai',
            imgUrl: 'photify.com',
-           reviewIds:  [1]
+           reviewIds:  [1],
+           rating: 4
          },
          2: {
            id: 2,
@@ -64,7 +65,8 @@
            phoneNumber: '674-353-8798',
            cuisine: 'Modern American',
            imgUrl: 'photify.com',
-           reviewIds: [2]
+           reviewIds: [2],
+           rating: 3
          } 
        }
        ui: {
