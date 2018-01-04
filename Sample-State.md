@@ -54,6 +54,7 @@
            address: ‘802 Northampton Rd, New York City, NY, 10044,
            phoneNumber: '674-353-8798',
            cuisine: 'Traditional Thai',
+           imgUrl: 'photify.com',
            reviewIds:  [1]
          },
          2: {
@@ -62,6 +63,7 @@
            address: ‘18 First Avenue, New York City, NY, 10032,
            phoneNumber: '674-353-8798',
            cuisine: 'Modern American',
+           imgUrl: 'photify.com',
            reviewIds: [2]
          } 
        }
