@@ -52,12 +52,16 @@
            id: 1,
            name: ‘Ginger Root’,
            address: ‘802 Northampton Rd, New York City, NY, 10044,
+           phoneNumber: '674-353-8798',
+           cuisine: 'Traditional Thai',
            reviewIds:  [1]
          },
          2: {
            id: 2,
            name: ‘Silver Spoon’,
            address: ‘18 First Avenue, New York City, NY, 10032,
+           phoneNumber: '674-353-8798',
+           cuisine: 'Modern American',
            reviewIds: [2]
          } 
        }
