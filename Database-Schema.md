@@ -17,6 +17,7 @@
 | `long`        | longitude        | not null     |
 | `created_at`  | datetime         | not null     |
 | `updated_at`  | datetime         | not null     |
+
 * `owner_id` references `users` 
 
 # `users`
@@ -33,7 +34,7 @@
 | Column Name   | Data Type        | Validations |
 | ------------- |:----------------:| -----------:|
 | `id`          | integer          | not null, primary key |
-| `rating`      | integer          | not null |
+| `user_rating` | integer          | not null |
 | `body`        | text             |      |
 | `business_id` | integer          | not null, foreign key |
 | `author_id`   | integer          | not null, foreign key |
